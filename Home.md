@@ -1,1 +1,1 @@
-Welcome to the hello-github wiki!
+探さなきゃね　君の涙のふるさと
